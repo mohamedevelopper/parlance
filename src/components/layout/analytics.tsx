@@ -6,18 +6,14 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 
 import { buttonClass } from '@/components/ui/primitives';
+import { GOOGLE_TAG_ID } from '@/config/google-tag';
 import { CONSENT_KEY, getConsent } from '@/lib/analytics';
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+const GA_ID = GOOGLE_TAG_ID;
 const VERCEL = process.env.NEXT_PUBLIC_VERCEL_ANALYTICS === '1';
 
 function loadGa(id: string) {
   if (document.getElementById('ga4')) return;
-  const s = document.createElement('script');
-  s.id = 'ga4';
-  s.async = true;
-  s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
-  document.head.appendChild(s);
   const w = window as unknown as { dataLayer: unknown[]; gtag: (...a: unknown[]) => void };
   w.dataLayer = w.dataLayer || [];
   w.gtag = function gtag() {
@@ -25,7 +21,18 @@ function loadGa(id: string) {
     w.dataLayer.push(arguments);
   };
   w.gtag('js', new Date());
-  w.gtag('config', id, { anonymize_ip: true });
+  const s = document.createElement('script');
+  s.id = 'ga4';
+  s.async = true;
+  if (id.startsWith('GTM-')) {
+    // Tag Manager container: its tags (GA4 included) are configured in Google Tag Manager.
+    w.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    s.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(id)}`;
+  } else {
+    w.gtag('config', id, { anonymize_ip: true });
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+  }
+  document.head.appendChild(s);
 }
 
 export function Analytics({ labels, cookiesHref }: { labels: { text: string; accept: string; decline: string; more: string }; cookiesHref: string }) {

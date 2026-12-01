@@ -1,7 +1,9 @@
 import type { NextConfig } from 'next';
 
+import { GOOGLE_TAG_ID } from './src/config/google-tag';
+
 const isDev = process.env.NODE_ENV !== 'production';
-const ga = !!process.env.NEXT_PUBLIC_GA_ID;
+const ga = !!GOOGLE_TAG_ID;
 
 // Content Security Policy. Inline scripts are allowed because the theme script and Next.js
 // hydration data are inline and pages are statically generated (nonces would force dynamic
