@@ -1,0 +1,6 @@
+# Report a security problem on parlancego.com or in the PARLANCE apps.
+Contact: mailto:parlancego@gmail.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en, fr, ar
+Canonical: https://parlancego.com/.well-known/security.txt
+Policy: https://parlancego.com/en/privacy
