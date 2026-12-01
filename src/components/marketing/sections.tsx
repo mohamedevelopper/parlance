@@ -153,9 +153,10 @@ export function FinalCta({ dict, locale }: { dict: Dictionary; locale: Locale })
 
               <div className="mt-9 flex flex-col items-center gap-4 lg:items-start">
                 {released ? (
-                  <div className="rounded-2xl bg-white p-3 text-navy">
+                  <>
                     <StoreButtons product={french} locale={locale} dict={dict} withQr />
-                  </div>
+                    <p className="text-sm text-white">{dict.home.hero.note}</p>
+                  </>
                 ) : (
                   <>
                     <div className="flex flex-wrap justify-center gap-3 lg:justify-start" aria-label={dict.store.comingSoon}>

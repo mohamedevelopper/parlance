@@ -3,10 +3,10 @@ export const home = {
   meta: {
     title: 'Apprenez une langue. Vivez la conversation.',
     description:
-      'PARLANCE vous aide à passer des mots aux vraies conversations : situations réelles, verbes essentiels, construction de phrases et pratique orale. PARLANCE Français arrive bientôt sur Android et iPhone.',
+      'PARLANCE vous aide à passer des mots aux vraies conversations : situations réelles, verbes essentiels, construction de phrases et pratique orale. PARLANCE Français est disponible sur Google Play ; la version iPhone arrive bientôt.',
   },
   hero: {
-    eyebrow: 'PARLANCE Français — bientôt sur Android et iPhone',
+    eyebrow: 'PARLANCE Français — disponible sur Google Play',
     title: 'Apprenez une langue.',
     titleAccent: 'Vivez la conversation.',
     text: 'Découvrez une façon plus intelligente d’apprendre les langues : des situations réelles, des exercices interactifs, un apprentissage visuel et des conversations naturelles.',

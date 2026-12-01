@@ -1,6 +1,6 @@
 # PARLANCE
 
-> PARLANCE is a free mobile app (coming soon to Android and iPhone) for learning to speak French through real-life situations. The app interface is in French. It is supported by ads; no account is needed and lessons work offline. Website: https://parlancego.com (English, French and Arabic).
+> PARLANCE is a free mobile app (available on Android via Google Play: https://play.google.com/store/apps/details?id=com.parlancego.app ; iPhone coming soon) for learning to speak French through real-life situations. The app interface is in French. It is supported by ads; no account is needed and lessons work offline. Website: https://parlancego.com (English, French and Arabic).
 
 What the app contains today: 4 levels (A1, A2, B1, B2), 192 lessons in 32 modules, dialogues read aloud, interactive exercises, flashcards with spaced review, speaking practice (record and compare; recordings stay on the phone) and a library of 933 conjugated French verbs. C1 is planned, not available. The content has not been reviewed by a certified teacher, and the app does not award diplomas or DELF/DALF equivalence.
 

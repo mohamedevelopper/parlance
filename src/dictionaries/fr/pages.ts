@@ -84,7 +84,7 @@ export const pages = {
     },
   },
   languagesPage: {
-    meta: { title: 'Langues', description: 'PARLANCE Français arrive bientôt. PARLANCE English et d’autres langues sont prévus. Découvrez ce qui est disponible et ce qui arrive ensuite.' },
+    meta: { title: 'Langues', description: 'PARLANCE Français est disponible sur Google Play. PARLANCE English et d’autres langues sont prévus. Découvrez ce qui est disponible et ce qui arrive ensuite.' },
     title: 'Choisissez la langue que vous voulez parler.',
     intro: 'Les produits disponibles, à venir et prévus sont clairement distingués. Une langue n’apparaît comme disponible que lorsque son application est publiée.',
     upcomingTitle: 'Bientôt disponible',
@@ -95,7 +95,7 @@ export const pages = {
     french: {
       meta: {
         title: 'PARLANCE Français — apprenez à parler français',
-        description: 'Apprenez le français grâce à des situations réelles : 192 leçons de A1 à B2, 933 verbes, des dialogues, de la pratique orale et un apprentissage hors ligne. Bientôt sur Android et iPhone.',
+        description: 'Apprenez le français grâce à des situations réelles : 192 leçons de A1 à B2, 933 verbes, des dialogues, de la pratique orale et un apprentissage hors ligne. Disponible sur Google Play ; bientôt sur iPhone.',
       },
       eyebrow: 'Cours de français · A1 à B2',
       title: 'Parlez français en situation réelle.',
@@ -130,7 +130,7 @@ export const pages = {
       privacyTitle: 'Confidentialité',
       privacy: 'Votre prénom, vos résultats et vos enregistrements ne quittent jamais votre téléphone. La version gratuite affiche des publicités Google AdMob, avec le formulaire de consentement de Google lorsque la loi l’exige. Tous les détails figurent dans notre Politique de confidentialité.',
       releaseTitle: 'État de la sortie',
-      release: 'L’application est développée et en test sur Android. Elle n’est pas encore publiée sur Google Play ni sur l’App Store.',
+      release: 'L’application est publiée sur Google Play pour Android. La version iPhone n’est pas encore sur l’App Store.',
       pricing: 'Gratuit, avec publicités. Aucun achat intégré.',
     },
     english: {
@@ -212,7 +212,7 @@ export const pages = {
     privacyNote: 'Nous utilisons vos coordonnées uniquement pour vous répondre. Consultez notre Politique de confidentialité.',
   },
   download: {
-    meta: { title: 'Télécharger', description: 'Téléchargez les applications PARLANCE pour Android et iPhone. PARLANCE Français arrive bientôt ; soyez prévenu du lancement.' },
+    meta: { title: 'Télécharger', description: 'Téléchargez les applications PARLANCE pour Android et iPhone. PARLANCE Français est disponible sur Google Play ; soyez prévenu de la sortie sur iPhone.' },
     title: 'PARLANCE sur votre téléphone.',
     intro: 'Les boutons des stores apparaîtront ici le jour de la sortie — jamais avant. D’ici là, laissez votre e-mail pour être prévenu de la publication d’une application.',
     notifyTitle: 'Être prévenu du lancement',
@@ -243,13 +243,13 @@ export const pages = {
   faq: [
     { q: 'Qu’est-ce que PARLANCE ?', a: 'PARLANCE est une famille d’applications d’apprentissage des langues construites autour d’une même méthode : passer des mots aux vraies conversations grâce à des situations, des verbes, la construction de phrases et la pratique orale. La première application, PARLANCE Français, enseigne le français.' },
     { q: 'Comment fonctionne la méthode d’apprentissage ?', a: 'Chaque leçon suit sept étapes : observer une situation, comprendre la règle, construire des phrases, parler, corriger, réviser par répétition espacée et confirmer la maîtrise. Tous les détails sont sur la page Méthode.' },
-    { q: 'Quelles langues sont disponibles ?', a: 'PARLANCE Français (français) est développé et arrive bientôt sur les stores. PARLANCE English est prévu. L’espagnol, l’allemand, l’italien, le portugais et l’arabe figurent sur la feuille de route, sans date de sortie.' },
+    { q: 'Quelles langues sont disponibles ?', a: 'PARLANCE Français (français) est disponible sur Google Play, et la version iPhone arrive bientôt. PARLANCE English est prévu. L’espagnol, l’allemand, l’italien, le portugais et l’arabe figurent sur la feuille de route, sans date de sortie.' },
     { q: 'PARLANCE convient-il aux débutants ?', a: 'Oui. PARLANCE Français commence au niveau A1 avec les salutations et les présentations. Si vous connaissez déjà un peu le français, un test de positionnement vous permet de commencer à un niveau plus élevé.' },
     { q: 'Puis-je pratiquer l’oral ?', a: 'Oui. Vous pouvez écouter chaque phrase, la répéter et vous enregistrer pour comparer avec le modèle, et vous jouez des dialogues guidés. L’application n’évalue pas automatiquement la prononciation : c’est vous qui jugez votre enregistrement.' },
     { q: 'PARLANCE fonctionne-t-il hors ligne ?', a: 'Oui. Toutes les leçons, tous les verbes et tous les exercices sont intégrés à l’application. La connexion Internet sert uniquement à afficher les publicités.' },
     { q: 'Ai-je besoin d’un compte ?', a: 'Non. Pas de compte, pas d’inscription. Votre progression reste sur votre téléphone.' },
     { q: 'PARLANCE est-il gratuit ?', a: 'PARLANCE Français sera gratuit, avec publicités. Il n’y a aucun achat intégré au lancement.' },
     { q: 'Puis-je utiliser PARLANCE pour l’anglais universitaire ?', a: 'Pas encore. L’anglais universitaire et professionnel est prévu dans PARLANCE English, qui n’est pas encore développé.' },
-    { q: 'PARLANCE est-il disponible sur Android et iOS ?', a: 'PARLANCE Français est développé pour Android et iPhone, mais n’est pas encore publié. Les liens vers les stores apparaîtront sur ce site le jour de la sortie.' },
+    { q: 'PARLANCE est-il disponible sur Android et iOS ?', a: 'PARLANCE Français est disponible sur Android via Google Play. La version iPhone arrive bientôt ; le lien App Store apparaîtra sur ce site le jour de la sortie.' },
   ],
 };

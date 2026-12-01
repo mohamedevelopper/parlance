@@ -3,10 +3,10 @@ export const home = {
   meta: {
     title: 'Learn a language. Live the conversation.',
     description:
-      'PARLANCE helps you move from words to real conversations: real-life situations, essential verbs, sentence building and speaking practice. PARLANCE Français is coming soon to Android and iPhone.',
+      'PARLANCE helps you move from words to real conversations: real-life situations, essential verbs, sentence building and speaking practice. PARLANCE Français is available now on Google Play; iPhone is coming soon.',
   },
   hero: {
-    eyebrow: 'PARLANCE Français — coming soon to Android and iPhone',
+    eyebrow: 'PARLANCE Français — now on Google Play',
     title: 'Learn a language.',
     titleAccent: 'Live the conversation.',
     text: 'Discover a smarter way to learn languages through real-life situations, interactive exercises, visual learning and natural conversations.',

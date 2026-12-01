@@ -36,10 +36,10 @@ export const products: Product[] = [
     appId: 'com.parlancego.app',
     language: 'french',
     logo: '/logos/parlance-francais.png',
-    status: 'upcoming',
+    status: 'released',
     version: '1.0.0',
-    platforms: ['android', 'ios'],
-    storeUrls: {},
+    platforms: ['android'],
+    storeUrls: { android: 'https://play.google.com/store/apps/details?id=com.parlancego.app' },
     screenshots: [
       { src: '/screenshots/fr-home.webp', key: 'home' },
       { src: '/screenshots/fr-academy.webp', key: 'academy' },

@@ -3,10 +3,10 @@ export const home = {
   meta: {
     title: 'تعلّم لغة. عِش المحادثة.',
     description:
-      'يساعدك PARLANCE على الانتقال من الكلمات إلى محادثات حقيقية: مواقف من الحياة اليومية، أفعال أساسية، بناء الجمل وممارسة التحدث. PARLANCE Français قريبًا على Android وiPhone.',
+      'يساعدك PARLANCE على الانتقال من الكلمات إلى محادثات حقيقية: مواقف من الحياة اليومية، أفعال أساسية، بناء الجمل وممارسة التحدث. PARLANCE Français متاح الآن على Google Play، ونسخة iPhone قريبًا.',
   },
   hero: {
-    eyebrow: 'PARLANCE Français — قريبًا على Android وiPhone',
+    eyebrow: 'PARLANCE Français — متاح الآن على Google Play',
     title: 'تعلّم لغة.',
     titleAccent: 'عِش المحادثة.',
     text: 'اكتشف طريقة أذكى لتعلّم اللغات من خلال مواقف من الحياة اليومية، وتمارين تفاعلية، وتعلّم بصري، ومحادثات طبيعية.',

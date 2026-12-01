@@ -84,7 +84,7 @@ export const pages = {
     },
   },
   languagesPage: {
-    meta: { title: 'Languages', description: 'PARLANCE Français is coming soon. PARLANCE English and other languages are planned. See what is available and what comes next.' },
+    meta: { title: 'Languages', description: 'PARLANCE Français is available on Google Play. PARLANCE English and other languages are planned. See what is available and what comes next.' },
     title: 'Choose the language you want to speak.',
     intro: 'Released, upcoming and planned products are clearly separated. A language appears as available only when its app is published.',
     upcomingTitle: 'Coming soon',
@@ -95,7 +95,7 @@ export const pages = {
     french: {
       meta: {
         title: 'PARLANCE Français — learn to speak French',
-        description: 'Learn French through real-life situations: 192 lessons from A1 to B2, 933 verbs, dialogues, speaking practice and offline learning. Coming soon to Android and iPhone.',
+        description: 'Learn French through real-life situations: 192 lessons from A1 to B2, 933 verbs, dialogues, speaking practice and offline learning. Available on Google Play; iPhone coming soon.',
       },
       eyebrow: 'French course · A1 to B2',
       title: 'Speak French in real situations.',
@@ -130,7 +130,7 @@ export const pages = {
       privacyTitle: 'Privacy',
       privacy: 'Your name, results and recordings never leave your phone. The free version shows Google AdMob ads, with Google’s consent form where required. Details in our Privacy Policy.',
       releaseTitle: 'Release status',
-      release: 'The app is built and in testing on Android. It is not yet published on Google Play or the App Store.',
+      release: 'The app is published on Google Play for Android. The iPhone version is not yet on the App Store.',
       pricing: 'Free, with ads. No in-app purchases.',
     },
     english: {
@@ -212,7 +212,7 @@ export const pages = {
     privacyNote: 'We use your details only to reply to you. See our Privacy Policy.',
   },
   download: {
-    meta: { title: 'Download', description: 'Download PARLANCE apps for Android and iPhone. PARLANCE Français is coming soon; get notified at launch.' },
+    meta: { title: 'Download', description: 'Download PARLANCE apps for Android and iPhone. PARLANCE Français is available on Google Play; get notified when the iPhone version launches.' },
     title: 'Get PARLANCE on your phone.',
     intro: 'Store buttons appear here on release day — never before. Until then, leave your email to be told when an app is published.',
     notifyTitle: 'Get notified at launch',
@@ -243,13 +243,13 @@ export const pages = {
   faq: [
     { q: 'What is PARLANCE?', a: 'PARLANCE is a family of language-learning apps built around one method: moving from words to real conversations through situations, verbs, sentence building and speaking practice. The first app, PARLANCE Français, teaches French.' },
     { q: 'How does the learning methodology work?', a: 'Each lesson follows seven steps: observe a situation, understand the rule, construct sentences, speak, correct, review with spaced repetition and confirm mastery. See the Methodology page for details.' },
-    { q: 'Which languages are available?', a: 'PARLANCE Français (French) is built and coming soon to the stores. PARLANCE English is planned. Spanish, German, Italian, Portuguese and Arabic are on the roadmap, without release dates.' },
+    { q: 'Which languages are available?', a: 'PARLANCE Français (French) is available on Google Play, and the iPhone version is coming soon. PARLANCE English is planned. Spanish, German, Italian, Portuguese and Arabic are on the roadmap, without release dates.' },
     { q: 'Is PARLANCE suitable for beginners?', a: 'Yes. PARLANCE Français starts at A1 with greetings and introductions. If you already know some French, a placement test lets you start at a higher level.' },
     { q: 'Can I practise speaking?', a: 'Yes. You can listen to every sentence, repeat it and record yourself to compare with the model, and you play guided dialogues. The app does not automatically score pronunciation: you judge your recording yourself.' },
     { q: 'Does PARLANCE work offline?', a: 'Yes. All lessons, verbs and exercises are inside the app. An internet connection is only used to show ads.' },
     { q: 'Do I need an account?', a: 'No. There is no account and no sign-up. Your progress stays on your phone.' },
     { q: 'Is PARLANCE free?', a: 'PARLANCE Français will be free, with ads. There are no in-app purchases at launch.' },
     { q: 'Can I use PARLANCE for academic English?', a: 'Not yet. Academic and professional English are planned for PARLANCE English, which is not built yet.' },
-    { q: 'Is PARLANCE available on Android and iOS?', a: 'PARLANCE Français is built for both Android and iPhone and is not yet published. Store links will appear on this site on release day.' },
+    { q: 'Is PARLANCE available on Android and iOS?', a: 'PARLANCE Français is available on Android through Google Play. The iPhone version is coming soon; its App Store link will appear on this site on release day.' },
   ],
 };
