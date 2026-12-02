@@ -1,11 +1,11 @@
 // مسودات الصفحات القانونية، مكتوبة استنادًا إلى ما يقوم به الموقع والتطبيق فعليًا.
 // يجب أن يراجعها مختص قانوني مؤهل قبل النشر.
-// تُملأ العناصر النائبة {publisher} و{address} و{email} و{domain} من src/config/site.ts.
+// تُملأ العناصر النائبة {publisher} و{email} و{domain} من src/config/site.ts.
 export const legal = {
   privacy: {
     meta: { title: 'سياسة الخصوصية', description: 'كيف يتعامل موقع PARLANCE وتطبيق PARLANCE Français مع بياناتك.' },
     title: 'سياسة الخصوصية',
-    intro: 'تشمل هذه السياسة الموقع {domain} وتطبيق الهاتف المحمول PARLANCE Français. الناشر: {publisher}، {address}. للتواصل: {email}.',
+    intro: 'تشمل هذه السياسة الموقع {domain} وتطبيق الهاتف المحمول PARLANCE Français. الناشر: {publisher}. للتواصل: {email}.',
     sections: [
       {
         title: '1. ملخص',
@@ -78,7 +78,7 @@ export const legal = {
   terms: {
     meta: { title: 'شروط الاستخدام', description: 'شروط استخدام موقع PARLANCE وتطبيقاته.' },
     title: 'شروط الاستخدام',
-    intro: 'تسري هذه الشروط على الموقع {domain} وعلى تطبيقات PARLANCE. الناشر: {publisher}، {address}. للتواصل: {email}.',
+    intro: 'تسري هذه الشروط على الموقع {domain} وعلى تطبيقات PARLANCE. الناشر: {publisher}. للتواصل: {email}.',
     sections: [
       { title: '1. الخدمة', body: ['يقدّم PARLANCE محتوى لتعلّم اللغات: دروس وتمارين وجداول أفعال ومقالات وأدوات مجانية عبر الإنترنت. ويُقدَّم الموقع والموارد المجانية دون مقابل ودون حساب.'] },
       { title: '2. المحتوى التعليمي', body: ['نحرص على دقة المحتوى، لكنه قد يتضمن أخطاء. لا يمنح PARLANCE مؤهلات، وإتمام مستوى ما لا يعادل امتحانًا رسميًا (DELF أو DALF أو IELTS أو TOEFL أو غيرها).', 'يقارن التصحيح الآلي إجابتك بإجابات نموذجية وقواعد بسيطة. وقد يقبل إجابة خاطئة أو يرفض إجابة صحيحة.'] },

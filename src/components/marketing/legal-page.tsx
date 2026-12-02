@@ -6,7 +6,7 @@ import { site } from '@/config/site';
 import type { Dictionary } from '@/dictionaries/types';
 import { fill, formatDate } from '@/lib/format';
 
-const values = { publisher: site.publisher.name, address: site.publisher.address, email: site.contactEmail, domain: site.domain };
+const values = { publisher: site.publisher.name, email: site.contactEmail, domain: site.domain };
 
 /** Linkifies e-mail addresses and URLs in legal text. */
 function Text({ text }: { text: string }) {

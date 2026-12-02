@@ -1,11 +1,11 @@
 // Projets de textes juridiques, rédigés à partir de ce que font réellement le site et l’application.
 // Doivent être relus par un juriste qualifié avant publication.
-// Les variables {publisher}, {address}, {email}, {domain} sont renseignées depuis src/config/site.ts.
+// Les variables {publisher}, {email}, {domain} sont renseignées depuis src/config/site.ts.
 export const legal = {
   privacy: {
     meta: { title: 'Politique de confidentialité', description: 'Comment le site PARLANCE et l’application PARLANCE Français traitent vos données.' },
     title: 'Politique de confidentialité',
-    intro: 'La présente politique couvre le site {domain} et l’application mobile PARLANCE Français. Éditeur : {publisher}, {address}. Contact : {email}.',
+    intro: 'La présente politique couvre le site {domain} et l’application mobile PARLANCE Français. Éditeur : {publisher}. Contact : {email}.',
     sections: [
       {
         title: '1. En bref',
@@ -78,7 +78,7 @@ export const legal = {
   terms: {
     meta: { title: 'Conditions d’utilisation', description: 'Conditions d’utilisation du site et des applications PARLANCE.' },
     title: 'Conditions d’utilisation',
-    intro: 'Les présentes conditions s’appliquent au site {domain} et aux applications PARLANCE. Éditeur : {publisher}, {address}. Contact : {email}.',
+    intro: 'Les présentes conditions s’appliquent au site {domain} et aux applications PARLANCE. Éditeur : {publisher}. Contact : {email}.',
     sections: [
       { title: '1. Le service', body: ['PARLANCE propose des contenus d’apprentissage des langues : leçons, exercices, tableaux de conjugaison, articles et outils en ligne gratuits. Le site et les ressources gratuites sont proposés gratuitement, sans compte.'] },
       { title: '2. Contenus pédagogiques', body: ['Nous veillons à l’exactitude des contenus, mais ils peuvent comporter des erreurs. PARLANCE ne délivre aucun diplôme, et terminer un niveau n’équivaut pas à un examen officiel (DELF, DALF, IELTS, TOEFL ou autres).', 'La correction automatique compare votre réponse à des réponses modèles et à des règles simples. Elle peut accepter une réponse fausse ou refuser une réponse juste.'] },

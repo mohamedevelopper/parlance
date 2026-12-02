@@ -1,11 +1,11 @@
 // Legal page drafts, written from what the website and the app actually do.
 // Must be reviewed by a qualified legal professional before publication.
-// Placeholders {publisher}, {address}, {email}, {domain} are filled from src/config/site.ts.
+// Placeholders {publisher}, {email}, {domain} are filled from src/config/site.ts.
 export const legal = {
   privacy: {
     meta: { title: 'Privacy Policy', description: 'How the PARLANCE website and the PARLANCE Français app handle your data.' },
     title: 'Privacy Policy',
-    intro: 'This policy covers the website {domain} and the mobile app PARLANCE Français. Publisher: {publisher}, {address}. Contact: {email}.',
+    intro: 'This policy covers the website {domain} and the mobile app PARLANCE Français. Publisher: {publisher}. Contact: {email}.',
     sections: [
       {
         title: '1. Summary',
@@ -78,7 +78,7 @@ export const legal = {
   terms: {
     meta: { title: 'Terms of Use', description: 'Terms for using the PARLANCE website and apps.' },
     title: 'Terms of Use',
-    intro: 'These terms apply to the website {domain} and to the PARLANCE apps. Publisher: {publisher}, {address}. Contact: {email}.',
+    intro: 'These terms apply to the website {domain} and to the PARLANCE apps. Publisher: {publisher}. Contact: {email}.',
     sections: [
       { title: '1. The service', body: ['PARLANCE provides language-learning content: lessons, exercises, verb tables, articles and free online tools. The website and the free resources are offered free of charge, without an account.'] },
       { title: '2. Educational content', body: ['We take care to make the content accurate, but it may contain errors. PARLANCE does not issue qualifications, and completing a level is not equivalent to an official exam (DELF, DALF, IELTS, TOEFL or others).', 'Automatic correction compares your answer with model answers and simple rules. It can accept a wrong answer or refuse a correct one.'] },

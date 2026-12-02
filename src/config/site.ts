@@ -15,7 +15,6 @@ export const site = {
   /** Legal publisher shown on legal pages (privacy policy, terms). */
   publisher: {
     name: 'Medysoft',
-    address: '86350',
   },
   /** Date the legal pages were last updated, ISO format. */
   legalUpdated: '2026-11-30',
