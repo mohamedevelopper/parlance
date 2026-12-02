@@ -34,7 +34,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       <div className="container-x relative grid items-center gap-14 pb-20 pt-12 sm:pt-16 lg:grid-cols-[1.05fr_1fr] lg:gap-8 lg:pb-28 lg:pt-20">
         <div>
           <Reveal>
-            <p className="inline-flex items-center gap-2.5 rounded-full border border-border bg-surface/80 py-1.5 pe-4 ps-1.5 text-sm font-medium text-muted shadow-sm backdrop-blur">
+            <p className="inline-flex items-center gap-2.5 glass-panel rounded-full py-1.5 pe-4 ps-1.5 text-sm font-medium text-muted">
               <span className="inline-flex min-w-24 items-center justify-center rounded-full bg-primary px-3 py-1 font-display font-bold text-white" aria-hidden>
                 <WordCycle words={GREETINGS} />
               </span>
@@ -90,13 +90,13 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
             {/* Floating conversation bubbles. */}
             <div aria-hidden className="pointer-events-none absolute inset-0 z-20" lang="fr" dir="ltr">
-              <p className="animate-pop absolute start-2 top-6 rounded-2xl rounded-es-sm bg-surface px-4 py-2.5 text-sm font-semibold text-text shadow-lg ring-1 ring-border [animation-delay:0.6s] sm:start-6">
+              <p className="animate-pop absolute start-2 top-6 glass-panel rounded-2xl rounded-es-sm px-4 py-2.5 text-sm font-semibold text-text [animation-delay:0.6s] sm:start-6">
                 Bonjour, madame ! 👋
               </p>
               <p className="animate-pop absolute bottom-24 end-0 rounded-2xl rounded-ee-sm bg-primary px-4 py-2.5 text-sm font-semibold text-white shadow-lg [animation-delay:1.1s] sm:end-4">
                 Vous allez bien ?
               </p>
-              <p className="animate-pop absolute bottom-10 start-4 flex items-center gap-2 rounded-full bg-surface px-3 py-2 text-xs font-bold text-success shadow-lg ring-1 ring-border [animation-delay:1.6s]">
+              <p className="animate-pop absolute bottom-10 start-4 glass-panel flex items-center gap-2 rounded-full px-3 py-2 text-xs font-bold text-success [animation-delay:1.6s]">
                 <CheckCircle2 className="size-4" /> Bonne réponse
               </p>
               <span className="animate-pop animate-pulse-ring absolute end-10 top-10 flex size-11 items-center justify-center rounded-full bg-secondary text-white shadow-lg [animation-delay:2s]">
@@ -104,7 +104,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               </span>
             </div>
           </Tilt>
-          <p className="mx-auto mt-2 w-fit rounded-full bg-surface/85 px-3 py-1 text-center text-xs text-muted backdrop-blur">{s.caption}</p>
+          <p className="mx-auto mt-2 w-fit glass-panel rounded-full px-3 py-1 text-center text-xs text-muted">{s.caption}</p>
         </Reveal>
       </div>
     </section>
