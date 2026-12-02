@@ -1,5 +1,5 @@
 'use client';
-// Light / dark / system theme. The choice is kept in localStorage ("parlance-theme") and
+// Light / dark / system theme. Dark is the default look of the site. The choice is kept in localStorage ("parlance-theme") and
 // applied before paint by THEME_SCRIPT in the root layout, so there is no flash.
 import { Monitor, Moon, Sun } from 'lucide-react';
 import { useEffect, useState } from 'react';
@@ -9,7 +9,7 @@ import { cx } from '@/components/ui/primitives';
 type Mode = 'light' | 'dark' | 'system';
 const KEY = 'parlance-theme';
 
-export const THEME_SCRIPT = `(function(){try{var m=localStorage.getItem('${KEY}');var d=m==='dark'||((!m||m==='system')&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.classList.toggle('dark',d);}catch(e){}})();`;
+export const THEME_SCRIPT = `(function(){try{var m=localStorage.getItem('${KEY}');var d=!m||m==='dark'||(m==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.classList.toggle('dark',d);}catch(e){}})();`;
 
 function apply(mode: Mode) {
   const dark = mode === 'dark' || (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
@@ -17,13 +17,13 @@ function apply(mode: Mode) {
 }
 
 export function ThemeToggle({ labels }: { labels: { theme: string; light: string; dark: string; system: string } }) {
-  const [mode, setMode] = useState<Mode>('system');
+  const [mode, setMode] = useState<Mode>('dark');
 
   useEffect(() => {
-    let saved: Mode = 'system';
+    let saved: Mode = 'dark';
     try {
       const v = localStorage.getItem(KEY);
-      if (v === 'light' || v === 'dark') saved = v;
+      if (v === 'light' || v === 'dark' || v === 'system') saved = v;
     } catch {}
     // eslint-disable-next-line react-hooks/set-state-in-effect -- read once from storage after hydration
     setMode(saved);
@@ -31,7 +31,7 @@ export function ThemeToggle({ labels }: { labels: { theme: string; light: string
     const onChange = () => {
       try {
         const v = localStorage.getItem(KEY);
-        if (!v || v === 'system') apply('system');
+        if (v === 'system') apply('system');
       } catch {}
     };
     mq.addEventListener('change', onChange);

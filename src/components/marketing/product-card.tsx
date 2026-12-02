@@ -14,7 +14,7 @@ export function ProductCard({ product, locale, dict, tagline, features }: { prod
   const planned = product.status === 'planned';
   const shot = product.screenshots[0];
   return (
-    <article className="card group relative flex flex-col overflow-hidden">
+    <article className="card lift group relative flex flex-col overflow-hidden">
       <div className={cx('relative flex h-72 items-end justify-center overflow-hidden', planned ? 'bg-surface-2' : 'bg-gradient-to-b from-primary-soft to-surface')}>
         {shot ? (
           <PhoneFrame src={shot.src} alt={dict.screenshots[shot.key as keyof Dictionary['screenshots']] ?? product.name} className="w-[190px] translate-y-24 transition-transform duration-300 ease-out group-hover:translate-y-20" sizes="190px" />

@@ -1,11 +1,13 @@
 'use client';
-// Sticky header: transparent at the top, frosted surface once the page scrolls.
+// Floating glass capsule header; the active link sits on a pill that slides between items.
 // Below 1024px the links move into a full-screen menu.
 import { Download, Menu, X } from 'lucide-react';
+import { LayoutGroup, motion } from 'motion/react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 
+import { useReducedMotion } from '@/components/ui/motion';
 import { Logo, buttonClass, cx } from '@/components/ui/primitives';
 import type { Locale } from '@/config/locales';
 import { localePath, stripLocale } from '@/lib/i18n';
@@ -33,6 +35,8 @@ export function Header({ locale, labels }: { locale: Locale; labels: HeaderLabel
   const current = stripLocale(pathname);
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [hovered, setHovered] = useState<string | null>(null);
+  const reduce = useReducedMotion();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -67,32 +71,46 @@ export function Header({ locale, labels }: { locale: Locale; labels: HeaderLabel
       <a href="#main" className="sr-only z-[60] rounded-full bg-primary px-4 py-2 font-semibold text-on-primary focus:not-sr-only focus:fixed focus:start-4 focus:top-4">
         {labels.skip}
       </a>
-      <header
-        className={cx(
-          'sticky top-0 z-50 transition-[background,border-color,backdrop-filter] duration-300',
-          scrolled || open ? 'border-b border-border bg-bg/80 backdrop-blur-xl' : 'border-b border-transparent',
-        )}>
-        <div className="container-x flex h-16 items-center gap-4 lg:h-[4.5rem]">
+      <header className={cx('sticky top-0 z-50 px-3 pt-3 transition-[padding] duration-300 sm:px-4', open && 'max-lg:bg-bg max-lg:pb-0')}>
+        <div
+          className={cx(
+            'glass mx-auto flex h-16 max-w-[1200px] items-center gap-4 rounded-full ps-4 pe-2 transition-[box-shadow,background] duration-300 sm:ps-5',
+            scrolled && 'shadow-[inset_0_1px_0_rgb(255_255_255/0.06),0_20px_50px_-20px_rgb(37_99_235/0.45)]',
+          )}>
           <Link href={localePath(locale, '/')} className="shrink-0 rounded-lg" aria-label={labels.siteName}>
             <Logo name={labels.siteName} />
           </Link>
 
-          <nav aria-label={labels.mainNav} className="ms-6 hidden lg:block">
-            <ul className="flex items-center gap-1">
-              {labels.links.map((l) => (
-                <li key={l.href}>
-                  <Link
-                    href={localePath(locale, l.href)}
-                    aria-current={isActive(l.href) ? 'page' : undefined}
-                    className={cx(
-                      'rounded-full px-3.5 py-2 text-sm2 font-medium transition-colors',
-                      isActive(l.href) ? 'bg-primary-soft text-primary' : 'text-muted hover:text-text',
-                    )}>
-                    {l.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+          <nav aria-label={labels.mainNav} className="ms-4 hidden lg:block">
+            <LayoutGroup>
+              <ul className="flex items-center gap-0.5" onMouseLeave={() => setHovered(null)}>
+                {labels.links.map((l) => {
+                  const active = isActive(l.href);
+                  return (
+                    <li key={l.href} className="relative">
+                      {active && (
+                        <motion.span
+                          layoutId="nav-active"
+                          transition={reduce ? { duration: 0 } : { type: 'spring', stiffness: 420, damping: 34 }}
+                          aria-hidden
+                          className="absolute inset-0 rounded-full bg-primary"
+                        />
+                      )}
+                      {!active && hovered === l.href && (
+                        <motion.span layoutId="nav-hover" transition={reduce ? { duration: 0 } : { type: 'spring', stiffness: 500, damping: 40 }} aria-hidden className="absolute inset-0 rounded-full bg-text/[0.07]" />
+                      )}
+                      <Link
+                        href={localePath(locale, l.href)}
+                        aria-current={active ? 'page' : undefined}
+                        onMouseEnter={() => setHovered(l.href)}
+                        className={cx('relative block rounded-full px-3.5 py-2 text-sm2 font-semibold transition-colors', active ? 'text-white' : 'text-muted hover:text-text')}>
+                        {l.label}
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </LayoutGroup>
           </nav>
 
           <div className="ms-auto flex items-center gap-1.5">
@@ -117,7 +135,7 @@ export function Header({ locale, labels }: { locale: Locale; labels: HeaderLabel
         </div>
 
         {open && (
-          <div id="mobile-menu" className="h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border bg-bg lg:hidden">
+          <div id="mobile-menu" className="h-[calc(100dvh-4.75rem)] overflow-y-auto bg-bg lg:hidden">
             <nav aria-label={labels.mainNav} className="container-x py-6">
               <ul className="flex flex-col gap-1">
                 {labels.links.map((l) => (

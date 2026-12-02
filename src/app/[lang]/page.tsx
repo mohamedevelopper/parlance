@@ -66,7 +66,7 @@ export default async function HomePage({ params }: PageProps<'/[lang]'>) {
         <p className="mt-6 text-center text-sm text-muted">{dict.screenshots.caption}</p>
       </Section>
 
-      <Section eyebrow={h.faq.eyebrow} title={h.faq.title} center className="bg-surface-2/50">
+      <Section eyebrow={h.faq.eyebrow} title={h.faq.title} center className="bg-surface-2/50 dark:bg-transparent">
         <Faq items={dict.pages.faq.slice(0, 6)} />
         <div className="mt-10 text-center">
           <Link href={`${localePath(locale, '/apps/french')}#faq`} className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-primary hover:underline">

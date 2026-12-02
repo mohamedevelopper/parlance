@@ -26,10 +26,7 @@ export function generateStaticParams() {
 }
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f8fafc' },
-    { media: '(prefers-color-scheme: dark)', color: '#0b1220' },
-  ],
+  themeColor: '#04070f',
 };
 
 export async function generateMetadata({ params }: LayoutProps<'/[lang]'>): Promise<Metadata> {
@@ -52,7 +49,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
   const dict = await getDictionary(lang);
 
   return (
-    <html lang={lang} dir={localeInfo[lang].dir} suppressHydrationWarning className={`${inter.variable} ${manrope.variable} ${arabic.variable}`}>
+    <html lang={lang} dir={localeInfo[lang].dir} suppressHydrationWarning className={`dark ${inter.variable} ${manrope.variable} ${arabic.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
@@ -60,6 +57,11 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
       <body className="flex min-h-dvh flex-col" suppressHydrationWarning>
         <ScrollProgress />
         <SmoothScroll />
+        <div aria-hidden className="ambient">
+          <span className="a1" />
+          <span className="a2" />
+          <span className="a3" />
+        </div>
         <div aria-hidden className="grain" />
         <Header
           locale={lang}

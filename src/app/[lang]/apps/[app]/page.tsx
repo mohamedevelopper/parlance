@@ -88,7 +88,7 @@ export default async function ProductPage({ params }: PageProps<'/[lang]/apps/[a
         </div>
       </section>
 
-      <Section className="bg-surface">
+      <Section className="bg-surface dark:bg-transparent">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
           <div className="space-y-5 text-lg leading-relaxed text-muted">
             {t.description.map((d) => (
@@ -116,7 +116,7 @@ export default async function ProductPage({ params }: PageProps<'/[lang]/apps/[a
         <HowSteps steps={dict.pages.method.steps} appLabel={dict.home.how.title} />
       </Section>
 
-      <Section title={t.curriculumTitle} text={t.curriculumText} className="bg-surface-2/50">
+      <Section title={t.curriculumTitle} text={t.curriculumText} className="bg-surface-2/50 dark:bg-transparent">
         {isFrench ? (
           <>
             <div className="grid gap-5 md:grid-cols-2">
@@ -157,7 +157,7 @@ export default async function ProductPage({ params }: PageProps<'/[lang]/apps/[a
       </Section>
 
       {shots.length > 0 && (
-        <Section title={shared.galleryTitle} center className="bg-surface">
+        <Section title={shared.galleryTitle} center className="bg-surface dark:bg-transparent">
           <Gallery shots={shots} labels={{ region: dict.screenshots.gallery, prev: dict.screenshots.prev, next: dict.screenshots.next, goTo: dict.screenshots.goTo }} />
           <p className="mt-6 text-center text-sm text-muted">{dict.screenshots.caption}</p>
         </Section>
@@ -196,7 +196,7 @@ export default async function ProductPage({ params }: PageProps<'/[lang]/apps/[a
         </div>
       </Section>
 
-      <Section id="faq" title={shared.faqTitle} center className="bg-surface-2/50">
+      <Section id="faq" title={shared.faqTitle} center className="bg-surface-2/50 dark:bg-transparent">
         <Faq items={dict.pages.faq} />
       </Section>
 

@@ -30,7 +30,7 @@ export default async function LanguagesPage({ params }: PageProps<'/[lang]/langu
           ))}
         </div>
       </Section>
-      <Section title={t.plannedTitle} text={t.plannedText} className="bg-surface">
+      <Section title={t.plannedTitle} text={t.plannedText} className="bg-surface dark:bg-transparent">
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {future.map((p) => (
             <li key={p.slug} className="rounded-2xl border border-dashed border-border-strong p-5">

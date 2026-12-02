@@ -25,7 +25,7 @@ export default async function MethodologyPage({ params }: PageProps<'/[lang]/met
         <HowSteps steps={t.steps} appLabel={dict.home.how.title} />
       </Section>
 
-      <Section title={t.principlesTitle} className="bg-surface">
+      <Section title={t.principlesTitle} className="bg-surface dark:bg-transparent">
         <div className="grid gap-5 md:grid-cols-2">
           {t.principles.map((p, i) => (
             <Reveal key={p.title} delay={(i % 2) * 0.06}>

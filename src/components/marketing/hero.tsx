@@ -22,7 +22,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const t = dict.home.hero;
   const s = dict.screenshots;
   return (
-    <section className="relative isolate overflow-hidden">
+    <section className="relative isolate -mt-[4.75rem] overflow-hidden pt-[4.75rem]">
       {/* Full-width background video: a lecture theatre in Paris (Pexels licence, see public/videos/CREDITS.md). */}
       <div aria-hidden className="absolute inset-0 -z-10">
         <AmbientVideo mp4="/videos/professor-whiteboard.mp4" webm="/videos/professor-whiteboard.webm" poster="/videos/professor-whiteboard-poster.webp" className="size-full object-cover" />
@@ -43,7 +43,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           </Reveal>
           <Reveal delay={0.05}>
             <h1 className="h-display mt-7 text-[2.75rem] text-text sm:text-6xl lg:text-7xl">
-              {t.title} <span className="block">{t.titleAccent}</span>
+              <span className="text-brand">{t.title}</span> <span className="block">{t.titleAccent}</span>
             </h1>
           </Reveal>
           <Reveal delay={0.1}>
@@ -72,6 +72,12 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
         <Reveal delay={0.1} y={30}>
           <Tilt className="relative mx-auto flex h-[560px] w-full max-w-[520px] items-center justify-center sm:h-[640px]">
+            {/* Halo in the logo colours behind the phones, with two thin orbit rings. */}
+            <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 flex items-center justify-center">
+              <div className="absolute size-[420px] rounded-full bg-[radial-gradient(circle,rgb(37_99_235/0.45),rgb(225_29_46/0.12)_55%,transparent_70%)] blur-2xl" />
+              <div className="animate-spin-slow absolute size-[460px] rounded-full border border-primary/20 [border-top-color:color-mix(in_srgb,var(--red)_60%,transparent)]" />
+              <div className="absolute size-[560px] rounded-full border border-primary/10" />
+            </div>
             <div className="animate-float absolute start-0 top-16 hidden w-[210px] [--r:-6deg] sm:block sm:w-[230px]" style={{ animationDelay: '-2s' }}>
               <PhoneFrame src="/screenshots/fr-dialogue.webp" alt={s.dialogue} sizes="230px" />
             </div>

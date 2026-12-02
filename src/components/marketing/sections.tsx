@@ -95,15 +95,20 @@ export function Capabilities({ dict }: { dict: Dictionary }) {
     { value: '100%', label: t.items.offline },
   ];
   return (
-    <Section eyebrow={t.eyebrow} title={t.title} text={t.text} className="bg-surface">
-      <dl className="grid grid-cols-2 border-s border-t border-border lg:grid-cols-3">
-        {items.map((it) => (
-          <div key={it.label} className="flex flex-col-reverse border-b border-e border-border p-6 sm:p-9">
-            <dt className="mt-3 max-w-[22ch] text-sm2 text-muted">{it.label}</dt>
-            <dd className="tabular font-display text-5xl font-extrabold leading-none tracking-tight text-text sm:text-6xl" dir="ltr">
-              <CountUp value={it.value} />
-            </dd>
-          </div>
+    <Section eyebrow={t.eyebrow} title={t.title} text={t.text}>
+      <dl className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+        {items.map((it, i) => (
+          <Reveal key={it.label} delay={i * 0.05}>
+            <div className="glow-card flex h-full min-h-40 flex-col-reverse justify-end p-5 sm:min-h-48 sm:p-8">
+              <span aria-hidden className="ghost-num max-sm:text-[4.5rem]" dir="ltr">
+                {it.value}
+              </span>
+              <dt className="relative z-10 mt-3 max-w-[22ch] text-sm2 font-medium text-muted">{it.label}</dt>
+              <dd className="text-brand tabular relative z-10 font-display text-4xl font-extrabold leading-none tracking-tight sm:text-6xl" dir="ltr">
+                <CountUp value={it.value} />
+              </dd>
+            </div>
+          </Reveal>
         ))}
       </dl>
       <p className="mt-8 inline-flex items-start gap-2 text-muted">

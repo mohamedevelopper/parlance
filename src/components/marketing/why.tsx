@@ -23,7 +23,7 @@ export function Why({ dict }: { dict: Dictionary }) {
   const t = dict.home.why;
   const [situations, verbs, build, speak, mistakes, pace] = t.features;
   return (
-    <Section eyebrow={t.eyebrow} title={t.title} className="bg-surface">
+    <Section eyebrow={t.eyebrow} title={t.title} className="bg-surface dark:bg-transparent">
       <div className="grid gap-5 md:grid-cols-2">
         <Reveal className="rounded-[1.25rem] border border-border bg-bg p-7">
           <h3 className="font-display text-lg font-bold text-muted">{t.passiveTitle}</h3>
