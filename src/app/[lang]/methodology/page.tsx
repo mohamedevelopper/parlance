@@ -26,7 +26,7 @@ export default async function MethodologyPage({ params }: PageProps<'/[lang]/met
       </Section>
 
       <Section title={t.principlesTitle} className="bg-surface dark:bg-transparent">
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="tones grid gap-5 md:grid-cols-2">
           {t.principles.map((p, i) => (
             <Reveal key={p.title} delay={(i % 2) * 0.06}>
               <div className="h-full rounded-[1.25rem] border border-border bg-bg p-7">

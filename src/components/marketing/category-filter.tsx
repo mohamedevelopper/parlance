@@ -22,7 +22,7 @@ export function CategoryFilter({ allLabel, label, categories, items }: { allLabe
           </button>
         ))}
       </div>
-      <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="tones grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map((i) => (
           <li key={i.key}>{i.node}</li>
         ))}

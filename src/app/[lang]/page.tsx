@@ -35,7 +35,7 @@ export default async function HomePage({ params }: PageProps<'/[lang]'>) {
       <ConversationTimeline steps={dict.pages.method.steps} locale={locale} labels={{ title: h.how.title, text: h.how.eyebrow }} />
 
       <Section id="languages" eyebrow={h.languages.eyebrow} title={h.languages.title} text={h.languages.text}>
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="tones grid gap-6 md:grid-cols-2">
           <ProductCard product={french} locale={locale} dict={dict} tagline={h.languages.french.tagline} features={h.languages.french.features} />
           <ProductCard product={english} locale={locale} dict={dict} tagline={h.languages.english.tagline} features={h.languages.english.features} />
         </div>

@@ -19,7 +19,7 @@ export default async function AboutPage({ params }: PageProps<'/[lang]/about'>) 
       <Breadcrumbs locale={locale} homeLabel={dict.breadcrumbs.home} label={dict.breadcrumbs.label} items={[{ name: dict.nav.about, path: '/about' }]} />
       <PageHero eyebrow={dict.nav.about} title={t.title} text={t.intro} />
       <Section>
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="tones grid gap-5 md:grid-cols-2">
           {t.blocks.map((b, i) => (
             <Reveal key={b.title} delay={(i % 2) * 0.06}>
               <div className="card h-full p-7">

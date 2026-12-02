@@ -10,10 +10,10 @@ import type { Article } from '@/types/content';
 
 export function ArticleCard({ article, locale, dict }: { article: Article; locale: Locale; dict: Dictionary }) {
   return (
-    <article className="card group relative flex h-full flex-col p-6 transition-shadow hover:shadow-md">
-      <p className="text-sm font-semibold text-primary">{dict.learn.blog.categories[article.category]}</p>
+    <article className="card lift group relative flex h-full flex-col p-6">
+      <p className="text-tone inline-flex w-fit items-center gap-2 text-sm font-semibold"><span aria-hidden className="size-2 rounded-full bg-current shadow-[0_0_10px_currentColor]" />{dict.learn.blog.categories[article.category]}</p>
       <h3 className="mt-3 font-display text-xl font-bold leading-snug text-text" lang="en">
-        <Link href={localePath(locale, `/blog/${article.slug}`)} className="after:absolute after:inset-0 group-hover:text-primary">
+        <Link href={localePath(locale, `/blog/${article.slug}`)} className="after:absolute after:inset-0 group-hover:text-(--tone)">
           <span className="relative">{article.title}</span>
         </Link>
       </h3>

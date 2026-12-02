@@ -57,7 +57,7 @@ export default async function ToolPage({ params }: PageProps<'/[lang]/resources/
       <section className="border-t border-border bg-surface-2/50 py-14">
         <div className="container-x">
           <h2 className="font-display text-xl font-bold">{dict.nav.resources}</h2>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+          <ul className="tones mt-6 grid gap-4 sm:grid-cols-3">
             {others.map((k) => (
               <li key={k}>
                 <Link href={localePath(locale, `/resources/${k}`)} className="card flex h-full items-center justify-between gap-3 p-5 font-semibold hover:text-primary">

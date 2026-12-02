@@ -24,7 +24,7 @@ export default async function DownloadPage({ params }: PageProps<'/[lang]/downlo
       <Breadcrumbs locale={locale} homeLabel={dict.breadcrumbs.home} label={dict.breadcrumbs.label} items={[{ name: dict.nav.download, path: '/download' }]} />
       <PageHero eyebrow={dict.nav.download} title={t.title} text={t.intro} />
       <Section className="!pt-12">
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="tones grid gap-6 md:grid-cols-2">
           {productPages.map((p) => (
             <div key={p.slug} className="card flex flex-col p-7">
               <div className="flex items-center justify-between gap-3">

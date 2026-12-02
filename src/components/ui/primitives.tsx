@@ -79,7 +79,7 @@ export function Section({ id, eyebrow, title, text, children, className, center,
 /** Page header for inner pages. */
 export function PageHero({ eyebrow, title, text, children }: { eyebrow?: string; title: string; text?: string; children?: ReactNode }) {
   return (
-    <section className="relative overflow-hidden border-b border-border">
+    <section className="page-glow relative overflow-hidden border-b border-border">
       <div aria-hidden className="bg-dots absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]" />
       <div className="container-x relative pb-16 pt-14 sm:pb-20 sm:pt-20">
         {eyebrow && <p className="eyebrow mb-4">{eyebrow}</p>}

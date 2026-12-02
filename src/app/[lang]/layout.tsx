@@ -8,7 +8,7 @@ import { Analytics } from '@/components/layout/analytics';
 import { Footer } from '@/components/layout/footer';
 import { Header } from '@/components/layout/header';
 import { THEME_SCRIPT } from '@/components/layout/theme-toggle';
-import { ScrollProgress, SmoothScroll } from '@/components/ui/motion';
+import { ScrollProgress, CardSpotlight, SmoothScroll } from '@/components/ui/motion';
 import { JsonLd } from '@/components/ui/primitives';
 import { isLocale, localeInfo, locales } from '@/config/locales';
 import { mainNav } from '@/config/navigation';
@@ -57,6 +57,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
       <body className="flex min-h-dvh flex-col" suppressHydrationWarning>
         <ScrollProgress />
         <SmoothScroll />
+        <CardSpotlight />
         <div aria-hidden className="ambient">
           <span className="a1" />
           <span className="a2" />

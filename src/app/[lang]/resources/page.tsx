@@ -35,22 +35,22 @@ export default async function ResourcesPage({ params }: PageProps<'/[lang]/resou
       <Breadcrumbs locale={locale} homeLabel={dict.breadcrumbs.home} label={dict.breadcrumbs.label} items={[{ name: dict.nav.resources, path: '/resources' }]} />
       <PageHero eyebrow={dict.nav.resources} title={t.title} text={t.intro} />
       <Section className="!pt-12">
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="tones grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {TOOL_KEYS.map((key) => {
             const Icon = TOOL_ICON[key];
             const tool = t.tools[key];
             return (
               <li key={key}>
-                <Link href={localePath(locale, `/resources/${key}`)} className="card group flex h-full flex-col p-6 transition-shadow hover:shadow-md">
+                <Link href={localePath(locale, `/resources/${key}`)} className="card group flex h-full flex-col p-6">
                   <span className="flex items-center justify-between">
-                    <span className="flex size-11 items-center justify-center rounded-xl bg-primary-soft text-primary">
+                    <span className="tone-tile size-12">
                       <Icon className="size-5" aria-hidden />
                     </span>
                     <Badge tone={TOOL_LANGUAGE[key] === 'fr' ? 'secondary' : TOOL_LANGUAGE[key] === 'en' ? 'primary' : 'muted'}>{langLabel[TOOL_LANGUAGE[key]]}</Badge>
                   </span>
                   <span className="mt-5 font-display text-lg font-bold text-text">{tool.title}</span>
                   <span className="mt-2 text-sm2 leading-relaxed text-muted">{tool.description}</span>
-                  <span className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold text-primary">
+                  <span className="text-tone mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold">
                     {t.open}
                     <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5 rtl:rotate-180" aria-hidden />
                   </span>

@@ -96,7 +96,7 @@ export function Capabilities({ dict }: { dict: Dictionary }) {
   ];
   return (
     <Section eyebrow={t.eyebrow} title={t.title} text={t.text}>
-      <dl className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+      <dl className="tones grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
         {items.map((it, i) => (
           <Reveal key={it.label} delay={i * 0.05}>
             <div className="glow-card flex h-full min-h-40 flex-col-reverse justify-end p-5 sm:min-h-48 sm:p-8">
@@ -104,7 +104,7 @@ export function Capabilities({ dict }: { dict: Dictionary }) {
                 {it.value}
               </span>
               <dt className="relative z-10 mt-3 max-w-[22ch] text-sm2 font-medium text-muted">{it.label}</dt>
-              <dd className="text-brand tabular relative z-10 font-display text-4xl font-extrabold leading-none tracking-tight sm:text-6xl" dir="ltr">
+              <dd className="text-tone-grad tabular relative z-10 font-display text-4xl font-extrabold leading-none tracking-tight sm:text-6xl" dir="ltr">
                 <CountUp value={it.value} />
               </dd>
             </div>

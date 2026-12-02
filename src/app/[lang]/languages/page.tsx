@@ -24,14 +24,14 @@ export default async function LanguagesPage({ params }: PageProps<'/[lang]/langu
       <Breadcrumbs locale={locale} homeLabel={dict.breadcrumbs.home} label={dict.breadcrumbs.label} items={[{ name: dict.nav.languages, path: '/languages' }]} />
       <PageHero eyebrow={dict.nav.languages} title={t.title} text={t.intro} />
       <Section>
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="tones grid gap-6 md:grid-cols-2">
           {withPage.map((p) => (
             <ProductCard key={p.slug} product={p} locale={locale} dict={dict} tagline={p.slug === 'french' ? h.french.tagline : h.english.tagline} features={p.slug === 'french' ? h.french.features : h.english.features} />
           ))}
         </div>
       </Section>
       <Section title={t.plannedTitle} text={t.plannedText} className="bg-surface dark:bg-transparent">
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <ul className="tones grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {future.map((p) => (
             <li key={p.slug} className="rounded-2xl border border-dashed border-border-strong p-5">
               <Clock className="size-5 text-muted" aria-hidden />

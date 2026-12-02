@@ -97,7 +97,7 @@ export default async function ProductPage({ params }: PageProps<'/[lang]/apps/[a
           </div>
           <div>
             <h2 className="h-section text-2xl sm:text-3xl">{t.featureTitle}</h2>
-            <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            <ul className="tones mt-8 grid gap-4 sm:grid-cols-2">
               {t.features.map((f) => (
                 <li key={f.title} className="rounded-2xl border border-border bg-bg p-5">
                   <p className="flex items-center gap-2 font-display font-bold">
@@ -119,7 +119,7 @@ export default async function ProductPage({ params }: PageProps<'/[lang]/apps/[a
       <Section title={t.curriculumTitle} text={t.curriculumText} className="bg-surface-2/50 dark:bg-transparent">
         {isFrench ? (
           <>
-            <div className="grid gap-5 md:grid-cols-2">
+            <div className="tones grid gap-5 md:grid-cols-2">
               {LEVEL_CODES.filter((c) => frenchCurriculum[c]).map((code) => {
                 const lv = frenchCurriculum[code];
                 const status = FRENCH_COVERAGE[code];
@@ -164,7 +164,7 @@ export default async function ProductPage({ params }: PageProps<'/[lang]/apps/[a
       )}
 
       <Section>
-        <div className="grid gap-5 md:grid-cols-3">
+        <div className="tones grid gap-5 md:grid-cols-3">
           <div className="card p-6">
             <h2 className="flex items-center gap-2 font-display text-lg font-bold">
               <Smartphone className="size-5 text-primary" aria-hidden />
