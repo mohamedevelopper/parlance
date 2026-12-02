@@ -1,4 +1,3 @@
-import { AlertTriangle } from 'lucide-react';
 import type { ReactNode } from 'react';
 
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
@@ -37,11 +36,7 @@ export function LegalPage({ locale, dict, path, label, title, intro, sections, c
       <Breadcrumbs locale={locale} homeLabel={dict.breadcrumbs.home} label={dict.breadcrumbs.label} items={[{ name: label, path }]} />
       <article className="container-x pb-20 pt-10">
         <div className="mx-auto max-w-3xl">
-          <p role="note" className="flex items-start gap-2.5 rounded-xl border border-warning/30 bg-warning-soft px-4 py-3 text-sm text-text">
-            <AlertTriangle className="mt-0.5 size-4 shrink-0 text-warning" aria-hidden />
-            {dict.legalReview}
-          </p>
-          <h1 className="h-display mt-8 text-4xl sm:text-5xl">{title}</h1>
+          <h1 className="h-display text-4xl sm:text-5xl">{title}</h1>
           <p className="mt-3 text-sm text-muted">
             {dict.updated} <time dateTime={site.legalUpdated}>{formatDate(site.legalUpdated, locale)}</time>
           </p>
