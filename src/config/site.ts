@@ -12,10 +12,10 @@ export const site = {
   secondarySlogan: 'Think naturally. Speak confidently.',
   contactEmail: 'parlancego@gmail.com',
   privacyEmail: 'parlancego@gmail.com',
-  /** Legal publisher shown on legal pages. Fill in before publication (see README → Before publishing). */
+  /** Legal publisher shown on legal pages (privacy policy, terms). */
   publisher: {
-    name: '[Publisher name or company]',
-    address: '[Postal address]',
+    name: 'Medysoft',
+    address: '86350',
   },
   /** Date the legal pages were last updated, ISO format. */
   legalUpdated: '2026-11-30',
