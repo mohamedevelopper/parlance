@@ -31,7 +31,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-bg" />
       </div>
 
-      <div className="container-x relative grid items-center gap-14 pb-20 pt-12 sm:pt-16 lg:grid-cols-[1.05fr_1fr] lg:gap-8 lg:pb-28 lg:pt-20">
+      <div className="container-x relative grid items-center gap-14 pb-12 pt-8 sm:pt-12 lg:grid-cols-[1.05fr_1fr] lg:gap-8 lg:pb-16 lg:pt-12">
         <div>
           <Reveal>
             <p className="inline-flex items-center gap-2.5 glass-panel rounded-full py-1.5 pe-4 ps-1.5 text-sm font-medium text-muted">

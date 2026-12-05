@@ -152,7 +152,7 @@ export function ConversationTimeline({ steps, locale, labels }: { steps: Step[];
 
   if (reduce) {
     return (
-      <section className="container-x py-24">
+      <section className="container-x py-14">
         <h2 className="h-section text-5xl">{labels.title}</h2>
         <ol className="mt-10 space-y-10">
           {steps.map((s, i) => (
@@ -174,8 +174,8 @@ export function ConversationTimeline({ steps, locale, labels }: { steps: Step[];
 
   const step = steps[active];
   return (
-    <section ref={ref} aria-label={labels.title} style={{ height: `${steps.length * 70}vh` }} className="relative">
-      <div className="sticky top-0 flex h-dvh items-center overflow-hidden">
+    <section ref={ref} aria-label={labels.title} style={{ height: `${steps.length * 55}vh` }} className="relative">
+      <div className="sticky top-[max(5.5rem,calc(50dvh-17rem))] flex items-center overflow-hidden py-4">
         <div className="container-x grid w-full items-center gap-8 md:grid-cols-[1fr_1.05fr] md:gap-16">
           <div>
             <p className="eyebrow">{labels.text}</p>
@@ -206,7 +206,7 @@ export function ConversationTimeline({ steps, locale, labels }: { steps: Step[];
                 </span>
                 <span className="tabular text-xs text-muted">A1 · M05</span>
               </div>
-              <div className="flex min-h-[22rem] flex-col justify-end gap-3" aria-live="polite">
+              <div className="flex min-h-[17rem] flex-col justify-end gap-3" aria-live="polite">
                 <AnimatePresence mode="popLayout">
                   {conversation.slice(Math.max(0, active - 1), active + 1).map((stage, i, arr) => (
                     <motion.div key={stage.kind} layout initial={{ opacity: 0 }} animate={{ opacity: i === arr.length - 1 ? 1 : 0.35 }} exit={{ opacity: 0, y: -30 }} transition={{ duration: 0.45, ease }} className="space-y-3">

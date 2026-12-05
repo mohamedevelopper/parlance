@@ -21,7 +21,7 @@ export default async function ContactPage({ params }: PageProps<'/[lang]/contact
     <>
       <Breadcrumbs locale={locale} homeLabel={dict.breadcrumbs.home} label={dict.breadcrumbs.label} items={[{ name: dict.nav.contact, path: '/contact' }]} />
       <PageHero eyebrow={dict.nav.contact} title={t.title} text={t.intro} />
-      <Section className="!pt-12">
+      <Section className="!pt-8">
         <div className="grid gap-10 lg:grid-cols-[1.6fr_1fr]">
           <div className="card p-6 sm:p-8">
             <ContactForm t={t} locale={locale} email={site.contactEmail} />

@@ -20,13 +20,13 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const french = products.find((p) => p.slug === 'french')!;
   const languages = products.filter((p) => p.hasPage);
   return (
-    <footer className="relative isolate mt-10 overflow-hidden border-t border-border bg-[linear-gradient(180deg,var(--surface),color-mix(in_srgb,var(--bg)_70%,var(--surface)))]">
+    <footer className="relative isolate mt-4 overflow-hidden border-t border-border bg-[linear-gradient(180deg,var(--surface),color-mix(in_srgb,var(--bg)_70%,var(--surface)))]">
       {/* French tricolour along the top edge, and soft light in the logo colours. */}
       <div aria-hidden className="absolute inset-x-0 top-0 h-[3px] bg-[linear-gradient(90deg,#1257d8_0%,#1257d8_33%,#ffffff_33%,#ffffff_66%,#e11d2e_66%,#e11d2e_100%)] opacity-90" />
       <div aria-hidden className="pointer-events-none absolute -start-40 -top-40 -z-10 size-[520px] rounded-full bg-[color-mix(in_srgb,var(--t-blue)_22%,transparent)] blur-[110px]" />
       <div aria-hidden className="pointer-events-none absolute -bottom-40 -end-32 -z-10 size-[460px] rounded-full bg-[color-mix(in_srgb,var(--t-red)_16%,transparent)] blur-[110px]" />
 
-      <div className="container-x pt-16">
+      <div className="container-x pt-12">
         {/* Get the app: a glass panel above the link columns. */}
         <div className="card tone-blue flex flex-col items-start justify-between gap-6 p-6 sm:p-8 md:flex-row md:items-center">
           <div className="flex items-center gap-4">
@@ -43,7 +43,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </div>
       </div>
 
-      <div className="container-x grid gap-12 py-14 lg:grid-cols-[1.3fr_2fr]">
+      <div className="container-x grid gap-10 py-10 lg:grid-cols-[1.3fr_2fr]">
         <div className="max-w-sm">
           <Link href={localePath(locale, '/')} className="inline-block rounded-lg" aria-label={site.name}>
             <Logo name={site.name} size={52} tagline={site.secondarySlogan} />

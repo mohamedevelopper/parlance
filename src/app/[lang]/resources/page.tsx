@@ -34,7 +34,7 @@ export default async function ResourcesPage({ params }: PageProps<'/[lang]/resou
     <>
       <Breadcrumbs locale={locale} homeLabel={dict.breadcrumbs.home} label={dict.breadcrumbs.label} items={[{ name: dict.nav.resources, path: '/resources' }]} />
       <PageHero eyebrow={dict.nav.resources} title={t.title} text={t.intro} />
-      <Section className="!pt-12">
+      <Section className="!pt-8">
         <ul className="tones grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {TOOL_KEYS.map((key) => {
             const Icon = TOOL_ICON[key];

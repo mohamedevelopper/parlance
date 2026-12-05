@@ -20,7 +20,7 @@ export default async function BlogPage({ params }: PageProps<'/[lang]/blog'>) {
       <PageHero eyebrow={dict.nav.blog} title={t.title} text={t.intro}>
         {locale !== 'en' && <p className="mt-4 text-sm text-muted">{t.englishOnly}</p>}
       </PageHero>
-      <section className="container-x py-14 sm:py-20">
+      <section className="container-x py-10 sm:py-14">
         <CategoryFilter
           allLabel={t.all}
           label={t.category}

@@ -49,7 +49,7 @@ export default async function ArticlePage({ params }: PageProps<'/[lang]/blog/[s
           { name: a.title, path: `/blog/${a.slug}` },
         ]}
       />
-      <article lang="en" dir="ltr" className="container-x pb-20 pt-10">
+      <article lang="en" dir="ltr" className="container-x pb-14 pt-8">
         <header className="mx-auto max-w-3xl">
           {locale !== 'en' && (
             <p lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} className="mb-6 rounded-xl bg-surface-2 px-4 py-2.5 text-sm text-muted">

@@ -34,7 +34,7 @@ export function LegalPage({ locale, dict, path, label, title, intro, sections, c
   return (
     <>
       <Breadcrumbs locale={locale} homeLabel={dict.breadcrumbs.home} label={dict.breadcrumbs.label} items={[{ name: label, path }]} />
-      <article className="container-x pb-20 pt-10">
+      <article className="container-x pb-14 pt-10">
         <div className="mx-auto max-w-3xl">
           <h1 className="h-display text-4xl sm:text-5xl">{title}</h1>
           <p className="mt-3 text-sm text-muted">

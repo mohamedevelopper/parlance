@@ -61,10 +61,10 @@ export function Badge({ children, tone = 'muted' }: { children: ReactNode; tone?
 
 export function Section({ id, eyebrow, title, text, children, className, center, as: As = 'section' }: { id?: string; eyebrow?: string; title?: string; text?: string; children?: ReactNode; className?: string; center?: boolean; as?: 'section' | 'div' }) {
   return (
-    <As id={id} className={cx('pb-24 pt-20 sm:pb-32 sm:pt-28', className)}>
+    <As id={id} className={cx('py-14 sm:py-20', className)}>
       <div className="container-x">
         {(eyebrow || title || text) && (
-          <header className={cx('mb-12 max-w-3xl sm:mb-16', center && 'mx-auto text-center')}>
+          <header className={cx('mb-8 max-w-3xl sm:mb-10', center && 'mx-auto text-center')}>
             {eyebrow && <p className="eyebrow mb-4">{eyebrow}</p>}
             {title && <h2 className="h-section text-3xl text-text sm:text-5xl">{title}</h2>}
             {text && <p className="mt-5 max-w-[62ch] text-lg leading-relaxed text-muted">{text}</p>}
@@ -81,7 +81,7 @@ export function PageHero({ eyebrow, title, text, children }: { eyebrow?: string;
   return (
     <section className="page-glow relative overflow-hidden border-b border-border">
       <div aria-hidden className="bg-dots absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]" />
-      <div className="container-x relative pb-16 pt-14 sm:pb-20 sm:pt-20">
+      <div className="container-x relative pb-10 pt-10 sm:pb-14 sm:pt-14">
         {eyebrow && <p className="eyebrow mb-4">{eyebrow}</p>}
         <h1 className="h-display max-w-4xl text-4xl text-text sm:text-6xl">{title}</h1>
         {text && <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">{text}</p>}

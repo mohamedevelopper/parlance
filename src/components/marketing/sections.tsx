@@ -20,7 +20,7 @@ const SHOT = (key: string) => `/screenshots/fr-${key === 'homeDark' ? 'home-dark
 export function Showcase({ dict, items, limit }: { dict: Dictionary; items: Dictionary['pages']['features']['items']; limit?: number }) {
   const list = limit ? items.slice(0, limit) : items;
   return (
-    <div className="space-y-20 sm:space-y-28">
+    <div className="space-y-14 sm:space-y-20">
       {list.map((it, i) => {
         const planned = 'planned' in it ? (it as { planned?: string }).planned : undefined;
         return (
@@ -138,7 +138,7 @@ export function FinalCta({ dict, locale }: { dict: Dictionary; locale: Locale })
   const released = hasStoreLink(french);
   const soon = dict.status[french.status];
   return (
-    <section className="py-20 sm:py-28">
+    <section className="py-12 sm:py-16">
       <div className="container-x">
         <div className="relative isolate overflow-hidden rounded-[2.25rem] bg-primary text-white shadow-[0_40px_80px_-30px_color-mix(in_srgb,var(--primary)_70%,transparent)]">
           {/* Texture and light: fine dot grid, soft top glow, deep corner shade. */}

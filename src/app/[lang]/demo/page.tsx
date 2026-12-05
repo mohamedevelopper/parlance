@@ -19,7 +19,7 @@ export default async function DemoPage({ params }: PageProps<'/[lang]/demo'>) {
     <>
       <Breadcrumbs locale={locale} homeLabel={dict.breadcrumbs.home} label={dict.breadcrumbs.label} items={[{ name: dict.nav.demo, path: '/demo' }]} />
       <PageHero eyebrow={dict.nav.demo} title={t.title} text={t.intro} />
-      <Section className="!pt-12">
+      <Section className="!pt-8">
         <Demo t={dict.learn.demo} locale={locale} />
         <div className="mt-12 flex flex-wrap justify-center gap-3">
           <ButtonLink href={localePath(locale, '/resources')} variant="secondary">

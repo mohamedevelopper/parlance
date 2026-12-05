@@ -57,7 +57,7 @@ export default async function ProductPage({ params }: PageProps<'/[lang]/apps/[a
 
       <section className="relative overflow-hidden">
         <div aria-hidden className="bg-dots absolute inset-0 [mask-image:radial-gradient(ellipse_at_top_right,black_20%,transparent_70%)]" />
-        <div className="container-x relative grid items-center gap-12 pb-16 pt-10 sm:pb-24 lg:grid-cols-[1.15fr_1fr]">
+        <div className="container-x relative grid items-center gap-12 pb-16 pt-10 sm:pb-16 lg:grid-cols-[1.15fr_1fr]">
           <div>
             <div className="flex flex-wrap items-center gap-3">
               {p.logo && <Image src={p.logo} alt="" width={56} height={56} className="rounded-2xl ring-1 ring-border" priority />}
